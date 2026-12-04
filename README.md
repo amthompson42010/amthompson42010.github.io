@@ -8,6 +8,7 @@ assets/style.css    styles
 assets/main.js      copy-email button + animated contour background
 favicon.svg
 .nojekyll           tells GitHub Pages to serve files as-is
+algoviz/            prebuilt AlgoViz app (source in ../algo-visualizer; rebuild with `npm run build:site` there)
 ```
 
 ## Publish to GitHub Pages
