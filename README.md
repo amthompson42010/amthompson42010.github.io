@@ -39,3 +39,11 @@ Then open http://localhost:8000.
 ## Updating
 
 Edit `index.html`, then `git commit -am "Update" && git push`. GitHub Pages redeploys automatically.
+
+## AlgoViz download counts
+
+`algoviz/` is a prebuilt copy of the AlgoViz app (source in `../algo-visualizer`; rebuild with `npm run build:site` there).
+Its source-code downloads are counted by a free public counter API. The **Sync AlgoViz download counts** workflow
+(`.github/workflows/sync-download-counts.yml`) copies those counts into `algoviz/downloads.json` every hour and commits
+the file when anything changed. Run it by hand from the Actions tab with *Run workflow*. Note: GitHub pauses scheduled
+workflows after 60 days without repository activity; re-enable it from the Actions tab if that happens.
